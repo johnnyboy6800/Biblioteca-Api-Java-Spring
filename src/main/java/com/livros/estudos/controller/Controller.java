@@ -28,7 +28,7 @@ public class Controller {
 	}
 	@GetMapping("/livros")
 	public List<Livro> listaLivros(){
-		return livroService.listralivro();
+		return livroService.listalivro();
 	}
 	
 	@GetMapping("/livros/{id}")

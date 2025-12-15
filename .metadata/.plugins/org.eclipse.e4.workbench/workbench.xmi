@@ -74,16 +74,18 @@
           <tags>persp.newWizSC:org.eclipse.jdt.junit.wizards.NewTestCaseCreationWizard</tags>
           <tags>persp.actionSet:org.eclipse.jdt.junit.JUnitActionSet</tags>
           <tags>persp.viewSC:org.eclipse.ant.ui.views.AntView</tags>
+          <tags>persp.actionSet:org.springsource.ide.eclipse.commons.launch.actionSet</tags>
           <tags>persp.editorOnboardingImageUri:platform:/plugin/org.eclipse.jdt.ui/$nl$/icons/full/onboarding_jperspective.svg</tags>
           <tags>persp.editorOnboardingText:Open a file or drop files here to open them.</tags>
           <tags>persp.editorOnboardingCommand:Find Actions$$$Ctrl+3</tags>
           <tags>persp.editorOnboardingCommand:Show Key Assist$$$Shift+Ctrl+L</tags>
           <tags>persp.editorOnboardingCommand:New$$$Ctrl+N</tags>
           <tags>persp.editorOnboardingCommand:Open Type$$$Shift+Ctrl+T</tags>
-          <children xsi:type="basic:PartSashContainer" xmi:id="__XocYaqWEfCgEcP3k9eTww" selectedElement="__XocaqqWEfCgEcP3k9eTww" horizontal="true">
+          <children xsi:type="basic:PartSashContainer" xmi:id="__XocYaqWEfCgEcP3k9eTww" selectedElement="__XocYqqWEfCgEcP3k9eTww" horizontal="true">
             <children xsi:type="basic:PartSashContainer" xmi:id="__XocYqqWEfCgEcP3k9eTww" containerData="2500" selectedElement="__XocY6qWEfCgEcP3k9eTww">
               <children xsi:type="basic:PartStack" xmi:id="__XocY6qWEfCgEcP3k9eTww" elementId="left" containerData="6000" selectedElement="__XocZKqWEfCgEcP3k9eTww">
                 <tags>org.eclipse.e4.primaryNavigationStack</tags>
+                <tags>active</tags>
                 <children xsi:type="advanced:Placeholder" xmi:id="__XocZKqWEfCgEcP3k9eTww" elementId="org.eclipse.jdt.ui.PackageExplorer" ref="__Xjj4KqWEfCgEcP3k9eTww" closeable="true">
                   <tags>View</tags>
                   <tags>categoryTag:Java</tags>
@@ -142,7 +144,6 @@
               <children xsi:type="basic:PartStack" xmi:id="__XocdKqWEfCgEcP3k9eTww" elementId="bottom" containerData="2500" selectedElement="__XocdaqWEfCgEcP3k9eTww">
                 <tags>org.eclipse.e4.secondaryDataStack</tags>
                 <tags>Oomph</tags>
-                <tags>active</tags>
                 <children xsi:type="advanced:Placeholder" xmi:id="__XocdaqWEfCgEcP3k9eTww" elementId="org.eclipse.ui.views.ProblemView" ref="__XkK8qqWEfCgEcP3k9eTww" closeable="true">
                   <tags>View</tags>
                   <tags>categoryTag:General</tags>
@@ -228,9 +229,10 @@
     <sharedElements xsi:type="basic:Part" xmi:id="__Xjj4KqWEfCgEcP3k9eTww" elementId="org.eclipse.jdt.ui.PackageExplorer" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Package Explorer" iconURI="platform:/plugin/org.eclipse.jdt.ui/icons/full/eview16/package.svg" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="org.eclipse.jdt.internal.ui.packageview.PackageExplorerPart"/>
       <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.jdt.ui"/>
-      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;view group_libraries=&quot;1&quot; layout=&quot;2&quot; linkWithEditor=&quot;0&quot; rootMode=&quot;1&quot; workingSetName=&quot;Aggregate for window 1760622592795&quot;>&#xA;&lt;customFilters userDefinedPatternsEnabled=&quot;false&quot;>&#xA;&lt;xmlDefinedFilters>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.StaticsFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.buildship.ui.packageexplorer.filter.gradle.buildfolder&quot; isEnabled=&quot;true&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.mylyn.java.ui.MembersFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.NonJavaProjectsFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer_patternFilterId_.*&quot; isEnabled=&quot;true&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.NonSharedProjectsFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.SyntheticMembersFilter&quot; isEnabled=&quot;true&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.ContainedLibraryFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.internal.ui.PackageExplorer.HideInnerClassFilesFilter&quot; isEnabled=&quot;true&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.internal.ui.PackageExplorer.EmptyInnerPackageFilter&quot; isEnabled=&quot;true&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.m2e.MavenModuleFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.buildship.ui.packageexplorer.filter.gradle.subProject&quot; isEnabled=&quot;true&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.ClosedProjectsFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.DeprecatedMembersFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.EmptyLibraryContainerFilter&quot; isEnabled=&quot;true&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.PackageDeclarationFilter&quot; isEnabled=&quot;true&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.ImportDeclarationFilter&quot; isEnabled=&quot;true&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.NonJavaElementFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.LibraryFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.CuAndClassFileFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.internal.ui.PackageExplorer.EmptyPackageFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.NonPublicFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.LocalTypesFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.FieldsFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;/xmlDefinedFilters>&#xA;&lt;/customFilters>&#xA;&lt;/view>"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;view group_libraries=&quot;1&quot; layout=&quot;2&quot; linkWithEditor=&quot;0&quot; rootMode=&quot;1&quot; workingSetName=&quot;Aggregate for window 1760622592795&quot;>&#xA;&lt;customFilters userDefinedPatternsEnabled=&quot;false&quot;>&#xA;&lt;xmlDefinedFilters>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.StaticsFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.buildship.ui.packageexplorer.filter.gradle.buildfolder&quot; isEnabled=&quot;true&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.mylyn.java.ui.MembersFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.NonJavaProjectsFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer_patternFilterId_.*&quot; isEnabled=&quot;true&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.NonSharedProjectsFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.SyntheticMembersFilter&quot; isEnabled=&quot;true&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.ContainedLibraryFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.m2e.MavenModuleFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.internal.ui.PackageExplorer.HideInnerClassFilesFilter&quot; isEnabled=&quot;true&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.internal.ui.PackageExplorer.EmptyInnerPackageFilter&quot; isEnabled=&quot;true&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.buildship.ui.packageexplorer.filter.gradle.subProject&quot; isEnabled=&quot;true&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.ClosedProjectsFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.DeprecatedMembersFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.EmptyLibraryContainerFilter&quot; isEnabled=&quot;true&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.PackageDeclarationFilter&quot; isEnabled=&quot;true&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.ImportDeclarationFilter&quot; isEnabled=&quot;true&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.NonJavaElementFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.LibraryFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.CuAndClassFileFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.internal.ui.PackageExplorer.EmptyPackageFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.NonPublicFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.LocalTypesFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;child filterId=&quot;org.eclipse.jdt.ui.PackageExplorer.FieldsFilter&quot; isEnabled=&quot;false&quot;/>&#xA;&lt;/xmlDefinedFilters>&#xA;&lt;/customFilters>&#xA;&lt;/view>"/>
       <tags>View</tags>
       <tags>categoryTag:Java</tags>
+      <tags>active</tags>
       <tags>activeOnClose</tags>
       <menus xmi:id="__aGhkKqWEfCgEcP3k9eTww" elementId="org.eclipse.jdt.ui.PackageExplorer">
         <tags>ViewMenu</tags>
@@ -256,7 +258,6 @@
       <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;view PRIMARY_SORT_FIELD=&quot;org.eclipse.ui.ide.severityAndDescriptionField&quot; categoryGroup=&quot;org.eclipse.ui.ide.severity&quot; markerContentGenerator=&quot;org.eclipse.ui.ide.problemsGenerator&quot;>&#xA;&lt;columnWidths org.eclipse.ui.ide.locationField=&quot;105&quot; org.eclipse.ui.ide.markerType=&quot;105&quot; org.eclipse.ui.ide.pathField=&quot;140&quot; org.eclipse.ui.ide.resourceField=&quot;105&quot; org.eclipse.ui.ide.severityAndDescriptionField=&quot;350&quot;/>&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.severityAndDescriptionField&quot;/>&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.resourceField&quot;/>&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.pathField&quot;/>&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.locationField&quot;/>&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.markerType&quot;/>&#xA;&lt;/view>"/>
       <tags>View</tags>
       <tags>categoryTag:General</tags>
-      <tags>active</tags>
       <menus xmi:id="__eX9kKqWEfCgEcP3k9eTww" elementId="org.eclipse.ui.views.ProblemView">
         <tags>ViewMenu</tags>
         <tags>menuContribution:menu</tags>
@@ -366,7 +367,7 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="__O9BgKqWEfCgEcP3k9eTww" elementId="org.eclipse.ui.workbench.file">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_FR0fAKusEfClEt1U5-WeJw" elementId="print" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/print_edit.svg" tooltip="Print" command="__EZXmaqWEfCgEcP3k9eTww"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_4MnRANnGEfCuAtC_ivVepA" elementId="print" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/print_edit.svg" tooltip="Print" command="__EZXmaqWEfCgEcP3k9eTww"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="__O9BgaqWEfCgEcP3k9eTww" elementId="group.edit" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -374,8 +375,8 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="__O9Bg6qWEfCgEcP3k9eTww" elementId="org.eclipse.ui.workbench.edit">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_FR1GEausEfClEt1U5-WeJw" elementId="undo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/undo_edit.svg" tooltip="Undo" enabled="false" command="__EXiK6qWEfCgEcP3k9eTww"/>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_FR1GEqusEfClEt1U5-WeJw" elementId="redo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/redo_edit.svg" tooltip="Redo" enabled="false" command="__EYJS6qWEfCgEcP3k9eTww"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_4Mn4ENnGEfCuAtC_ivVepA" elementId="undo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/undo_edit.svg" tooltip="Undo" enabled="false" command="__EXiK6qWEfCgEcP3k9eTww"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_4Mn4EdnGEfCuAtC_ivVepA" elementId="redo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/redo_edit.svg" tooltip="Redo" enabled="false" command="__EYJS6qWEfCgEcP3k9eTww"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="__O9BhKqWEfCgEcP3k9eTww" elementId="additions" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -396,7 +397,7 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="__O9okqqWEfCgEcP3k9eTww" elementId="org.eclipse.ui.workbench.navigate">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_FR1tJausEfClEt1U5-WeJw" elementId="org.eclipse.ui.window.pinEditor" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/pin_editor.svg" tooltip="Pin Editor" enabled="false" type="Check" command="__EZXU6qWEfCgEcP3k9eTww"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_4MofItnGEfCuAtC_ivVepA" elementId="org.eclipse.ui.window.pinEditor" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/pin_editor.svg" tooltip="Pin Editor" enabled="false" type="Check" command="__EZXU6qWEfCgEcP3k9eTww"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="__O9ok6qWEfCgEcP3k9eTww" elementId="group.editor" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -467,6 +468,7 @@
     <bindings xmi:id="__EuHhqqWEfCgEcP3k9eTww" keySequence="ALT+SHIFT+F2" command="__EYwe6qWEfCgEcP3k9eTww"/>
     <bindings xmi:id="__EuHh6qWEfCgEcP3k9eTww" keySequence="ALT+SHIFT+F3" command="__EZXo6qWEfCgEcP3k9eTww"/>
     <bindings xmi:id="__EuHjKqWEfCgEcP3k9eTww" keySequence="SHIFT+DEL" command="__EXiMaqWEfCgEcP3k9eTww"/>
+    <bindings xmi:id="_4E6tkNnGEfCuAtC_ivVepA" keySequence="CTRL+6" command="_4EugYdnGEfCuAtC_ivVepA"/>
   </bindingTables>
   <bindingTables xmi:id="__EnZwKqWEfCgEcP3k9eTww" elementId="org.eclipse.ui.textEditorScope" bindingContext="__EbzkqqWEfCgEcP3k9eTww">
     <bindings xmi:id="__Eon4KqWEfCgEcP3k9eTww" keySequence="CTRL+SHIFT+CR" command="__EZXoqqWEfCgEcP3k9eTww"/>
@@ -520,6 +522,8 @@
     <bindings xmi:id="__EuHl6qWEfCgEcP3k9eTww" keySequence="CTRL+SHIFT+NUMPAD_DIVIDE" command="__EYwS6qWEfCgEcP3k9eTww"/>
     <bindings xmi:id="__EuukqqWEfCgEcP3k9eTww" keySequence="ALT+/" command="__EZ-ZaqWEfCgEcP3k9eTww"/>
     <bindings xmi:id="__EuulqqWEfCgEcP3k9eTww" keySequence="SHIFT+CR" command="__EZ-YKqWEfCgEcP3k9eTww"/>
+    <bindings xmi:id="_4E6tkdnGEfCuAtC_ivVepA" keySequence="CTRL+/" command="_4EugUdnGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E7UodnGEfCuAtC_ivVepA" keySequence="CTRL+SHIFT+C" command="_4EugUdnGEfCuAtC_ivVepA"/>
   </bindingTables>
   <bindingTables xmi:id="__Eon4qqWEfCgEcP3k9eTww" elementId="org.eclipse.mylyn.tasks.ui.views.tasks" bindingContext="__Ebzo6qWEfCgEcP3k9eTww">
     <bindings xmi:id="__Eon46qWEfCgEcP3k9eTww" keySequence="CTRL+CR" command="__EW7haqWEfCgEcP3k9eTww"/>
@@ -702,6 +706,12 @@
     <bindings xmi:id="__EuuoaqWEfCgEcP3k9eTww" keySequence="ALT+SHIFT+D T" command="__EVtCKqWEfCgEcP3k9eTww"/>
     <bindings xmi:id="__EuuoqqWEfCgEcP3k9eTww" keySequence="ALT+SHIFT+D J" command="__EYwu6qWEfCgEcP3k9eTww"/>
     <bindings xmi:id="__Euuo6qWEfCgEcP3k9eTww" keySequence="ALT+SHIFT+D Q" command="__EYJPaqWEfCgEcP3k9eTww"/>
+    <bindings xmi:id="_4E9w4dnGEfCuAtC_ivVepA" keySequence="ALT+SHIFT+X B" command="_4EvHcNnGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E-_ANnGEfCuAtC_ivVepA" keySequence="ALT+CTRL+SHIFT+B D" command="_4EvHatnGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E-_AdnGEfCuAtC_ivVepA" keySequence="ALT+CTRL+SHIFT+B F" command="_4EugXdnGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E-_BNnGEfCuAtC_ivVepA" keySequence="ALT+CTRL+SHIFT+B R" command="_4EugetnGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E-_BdnGEfCuAtC_ivVepA" keySequence="ALT+CTRL+SHIFT+B S" command="_4EugjtnGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E_mENnGEfCuAtC_ivVepA" keySequence="ALT+SHIFT+D B" command="_4EvHadnGEfCuAtC_ivVepA"/>
   </bindingTables>
   <bindingTables xmi:id="__Eon56qWEfCgEcP3k9eTww" elementId="org.eclipse.jdt.ui.javaEditorScope" bindingContext="__EbzoqqWEfCgEcP3k9eTww">
     <bindings xmi:id="__Eon6KqWEfCgEcP3k9eTww" keySequence="CTRL+SHIFT+P" command="__EYwoqqWEfCgEcP3k9eTww"/>
@@ -747,6 +757,8 @@
     <bindings xmi:id="__Es5bKqWEfCgEcP3k9eTww" keySequence="F4" command="__EVs-qqWEfCgEcP3k9eTww"/>
     <bindings xmi:id="__EtgcqqWEfCgEcP3k9eTww" keySequence="ALT+SHIFT+ARROW_UP" command="__EYJlqqWEfCgEcP3k9eTww"/>
     <bindings xmi:id="__EtgdqqWEfCgEcP3k9eTww" keySequence="ALT+SHIFT+ARROW_DOWN" command="__EYJmaqWEfCgEcP3k9eTww"/>
+    <bindings xmi:id="_4E-_AtnGEfCuAtC_ivVepA" keySequence="CTRL+SHIFT+NUMPAD_MULTIPLY" command="_4EugiNnGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E-_A9nGEfCuAtC_ivVepA" keySequence="CTRL+SHIFT+NUMPAD_DIVIDE" command="_4EughNnGEfCuAtC_ivVepA"/>
   </bindingTables>
   <bindingTables xmi:id="__EpO9aqWEfCgEcP3k9eTww" elementId="org.eclipse.jdt.ui.classFileEditorScope" bindingContext="__EbznaqWEfCgEcP3k9eTww">
     <bindings xmi:id="__EpO9qqWEfCgEcP3k9eTww" keySequence="CTRL+1" command="__EZ-mKqWEfCgEcP3k9eTww"/>
@@ -822,6 +834,7 @@
   </bindingTables>
   <bindingTables xmi:id="__ErrQ6qWEfCgEcP3k9eTww" elementId="org.eclipse.debug.ui.console" bindingContext="__EbzlaqWEfCgEcP3k9eTww">
     <bindings xmi:id="__ErrRKqWEfCgEcP3k9eTww" keySequence="CTRL+D" command="__EZ-h6qWEfCgEcP3k9eTww"/>
+    <bindings xmi:id="_4E77sNnGEfCuAtC_ivVepA" keySequence="CTRL+R" command="_4Eugd9nGEfCuAtC_ivVepA"/>
   </bindingTables>
   <bindingTables xmi:id="__Es5YaqWEfCgEcP3k9eTww" elementId="org.eclipse.mylyn.internal.wikitext.ui.editor.basicMarkupSourceContext" bindingContext="__EbzpaqWEfCgEcP3k9eTww">
     <bindings xmi:id="__Es5YqqWEfCgEcP3k9eTww" keySequence="F1" command="__EVtCaqWEfCgEcP3k9eTww"/>
@@ -893,6 +906,23 @@
   <bindingTables xmi:id="__XiV0qqWEfCgEcP3k9eTww" bindingContext="__XiV0aqWEfCgEcP3k9eTww"/>
   <bindingTables xmi:id="__XiV1KqWEfCgEcP3k9eTww" bindingContext="__XiV06qWEfCgEcP3k9eTww"/>
   <bindingTables xmi:id="__XiV1qqWEfCgEcP3k9eTww" bindingContext="__XiV1aqWEfCgEcP3k9eTww"/>
+  <bindingTables xmi:id="_4E6GgNnGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.ui.structuredTextEditorScope" bindingContext="_4EwVgNnGEfCuAtC_ivVepA">
+    <bindings xmi:id="_4E6GgdnGEfCuAtC_ivVepA" keySequence="CTRL+SHIFT+P" command="_4EugddnGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E6tktnGEfCuAtC_ivVepA" keySequence="CTRL+SHIFT+A" command="_4EvHcdnGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E7UoNnGEfCuAtC_ivVepA" keySequence="CTRL+SHIFT+C" command="_4EvHY9nGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E7UotnGEfCuAtC_ivVepA" keySequence="CTRL+SHIFT+F" command="_4EvHbdnGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E77sdnGEfCuAtC_ivVepA" keySequence="CTRL+I" command="_4EvHYNnGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E77stnGEfCuAtC_ivVepA" keySequence="CTRL+O" command="_4EugeNnGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E77s9nGEfCuAtC_ivVepA" keySequence="CTRL+SHIFT+/" command="_4EugctnGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E9J0NnGEfCuAtC_ivVepA" keySequence="CTRL+SHIFT+\" command="_4EuggdnGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E9w4NnGEfCuAtC_ivVepA" keySequence="F3" command="_4EugdNnGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E9w4tnGEfCuAtC_ivVepA" keySequence="ALT+SHIFT+ARROW_UP" command="_4EughdnGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E-X8NnGEfCuAtC_ivVepA" keySequence="ALT+SHIFT+ARROW_DOWN" command="_4Eugh9nGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E-X8dnGEfCuAtC_ivVepA" keySequence="ALT+SHIFT+ARROW_LEFT" command="_4EugVNnGEfCuAtC_ivVepA"/>
+    <bindings xmi:id="_4E-X8tnGEfCuAtC_ivVepA" keySequence="ALT+SHIFT+ARROW_RIGHT" command="_4EugftnGEfCuAtC_ivVepA"/>
+  </bindingTables>
+  <bindingTables xmi:id="_4LwVYNnGEfCuAtC_ivVepA" bindingContext="_4LvuUNnGEfCuAtC_ivVepA"/>
+  <bindingTables xmi:id="_4LwVYtnGEfCuAtC_ivVepA" bindingContext="_4LwVYdnGEfCuAtC_ivVepA"/>
   <rootContext xmi:id="__D19uqqWEfCgEcP3k9eTww" elementId="org.eclipse.ui.contexts.dialogAndWindow" contributorURI="platform:/plugin/org.eclipse.platform" name="In Dialogs and Windows" description="Either a dialog or a window is open">
     <children xmi:id="__D19u6qWEfCgEcP3k9eTww" elementId="org.eclipse.ui.contexts.window" contributorURI="platform:/plugin/org.eclipse.platform" name="In Windows" description="A window is open">
       <children xmi:id="__D19vKqWEfCgEcP3k9eTww" elementId="org.eclipse.e4.ui.contexts.views" contributorURI="platform:/plugin/org.eclipse.platform" name="%bindingcontext.name.bindingView"/>
@@ -910,6 +940,10 @@
         </children>
         <children xmi:id="__EbzqKqWEfCgEcP3k9eTww" elementId="org.eclipse.ant.ui.AntEditorScope" name="Editing Ant Buildfiles" description="Editing Ant Buildfiles Context"/>
         <children xmi:id="__Ebzq6qWEfCgEcP3k9eTww" elementId="org.eclipse.jdt.ui.propertiesEditorScope" name="Editing Properties Files" description="Editing Properties Files Context"/>
+        <children xmi:id="_4EwVgNnGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.ui.structuredTextEditorScope" name="Editing in Structured Text Editors" description="Editing in Structured Text Editors">
+          <children xmi:id="_4EwVgdnGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.comments" name="Source Comments in Structured Text Editors" description="Source Comments in Structured Text Editors"/>
+          <children xmi:id="_4EwVgtnGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.hideFormat" name="Editing in Structured Text Editors" description="Editing in Structured Text Editors"/>
+        </children>
       </children>
       <children xmi:id="__EbzlaqWEfCgEcP3k9eTww" elementId="org.eclipse.debug.ui.console" name="In I/O Console" description="In I/O console"/>
       <children xmi:id="__EbzlqqWEfCgEcP3k9eTww" elementId="org.eclipse.terminal.view.ui.TerminalsView" name="In Terminal View" description="Show modified keyboard shortcuts in context menu"/>
@@ -970,6 +1004,8 @@
   <rootContext xmi:id="__XiV0aqWEfCgEcP3k9eTww" elementId="org.eclipse.ui.WorkingSetActionSet" name="Auto::org.eclipse.ui.WorkingSetActionSet"/>
   <rootContext xmi:id="__XiV06qWEfCgEcP3k9eTww" elementId="org.eclipse.ui.actionSet.openFiles" name="Auto::org.eclipse.ui.actionSet.openFiles"/>
   <rootContext xmi:id="__XiV1aqWEfCgEcP3k9eTww" elementId="org.eclipse.ui.edit.text.actionSet.presentation" name="Auto::org.eclipse.ui.edit.text.actionSet.presentation"/>
+  <rootContext xmi:id="_4LvuUNnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.launchActionSet" name="Auto::org.eclipse.linuxtools.docker.launchActionSet"/>
+  <rootContext xmi:id="_4LwVYdnGEfCuAtC_ivVepA" elementId="org.springsource.ide.eclipse.commons.launch.actionSet" name="Auto::org.springsource.ide.eclipse.commons.launch.actionSet"/>
   <descriptors xmi:id="__GXGMKqWEfCgEcP3k9eTww" elementId="org.eclipse.e4.ui.compatibility.editor" allowMultiple="true" category="org.eclipse.e4.primaryDataStack" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor">
     <tags>Editor</tags>
     <tags>removeOnHide</tags>
@@ -1367,6 +1403,42 @@
     <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.ui.workbench.texteditor"/>
     <tags>View</tags>
     <tags>categoryTag:General</tags>
+  </descriptors>
+  <descriptors xmi:id="_4LoZkNnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.dockerContainersView" label="Docker Containers" iconURI="platform:/plugin/org.eclipse.linuxtools.docker.ui/icons/mock-repository.gif" tooltip="" category="Docker" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
+    <persistedState key="originalCompatibilityViewClass" value="org.eclipse.linuxtools.internal.docker.ui.views.DockerContainersView"/>
+    <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.linuxtools.docker.ui"/>
+    <tags>View</tags>
+    <tags>categoryTag:Docker</tags>
+  </descriptors>
+  <descriptors xmi:id="_4LpAoNnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.dockerImagesView" label="Docker Images" iconURI="platform:/plugin/org.eclipse.linuxtools.docker.ui/icons/dbgroup_obj.gif" tooltip="" category="Docker" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
+    <persistedState key="originalCompatibilityViewClass" value="org.eclipse.linuxtools.internal.docker.ui.views.DockerImagesView"/>
+    <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.linuxtools.docker.ui"/>
+    <tags>View</tags>
+    <tags>categoryTag:Docker</tags>
+  </descriptors>
+  <descriptors xmi:id="_4LpnsNnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.dockerExplorerView" label="Docker Explorer" iconURI="platform:/plugin/org.eclipse.linuxtools.docker.ui/icons/repositories-blue.gif" tooltip="" category="Docker" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
+    <persistedState key="originalCompatibilityViewClass" value="org.eclipse.linuxtools.internal.docker.ui.views.DockerExplorerView"/>
+    <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.linuxtools.docker.ui"/>
+    <tags>View</tags>
+    <tags>categoryTag:Docker</tags>
+  </descriptors>
+  <descriptors xmi:id="_4LpnsdnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.dockerImageHierarchyView" label="Docker Image Hierarchy" iconURI="platform:/plugin/org.eclipse.linuxtools.docker.ui/icons/class_hi.png" tooltip="" category="Docker" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
+    <persistedState key="originalCompatibilityViewClass" value="org.eclipse.linuxtools.internal.docker.ui.views.DockerImageHierarchyView"/>
+    <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.linuxtools.docker.ui"/>
+    <tags>View</tags>
+    <tags>categoryTag:Docker</tags>
+  </descriptors>
+  <descriptors xmi:id="_4LqOwNnGEfCuAtC_ivVepA" elementId="org.springframework.ide.eclipse.boot.dash.views.BootDashView" label="Boot Dashboard" iconURI="platform:/plugin/org.springframework.ide.eclipse.boot.dash/icons/boot-icon.png" tooltip="" category="Other" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
+    <persistedState key="originalCompatibilityViewClass" value="org.springframework.ide.eclipse.boot.dash.views.BootDashTreeView"/>
+    <persistedState key="originalCompatibilityViewBundle" value="org.springframework.ide.eclipse.boot.dash"/>
+    <tags>View</tags>
+    <tags>categoryTag:Other</tags>
+  </descriptors>
+  <descriptors xmi:id="_4Lq10NnGEfCuAtC_ivVepA" elementId="org.springframework.tooling.ls.eclipse.gotosymbol.view.SpringSymbolsView" label="Spring Symbols" iconURI="platform:/plugin/org.springframework.tooling.ls.eclipse.gotosymbol/icons/boot-icon.png" tooltip="" category="Other" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
+    <persistedState key="originalCompatibilityViewClass" value="org.springframework.tooling.ls.eclipse.gotosymbol.view.SpringSymbolsView"/>
+    <persistedState key="originalCompatibilityViewBundle" value="org.springframework.tooling.ls.eclipse.gotosymbol"/>
+    <tags>View</tags>
+    <tags>categoryTag:Other</tags>
   </descriptors>
   <trimContributions xmi:id="_2r10UF9tEeO-yojH_y4TJA" elementId="org.eclipse.ui.ide.application.trimcontribution.QuickAccess" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" toBeRendered="false" parentId="org.eclipse.ui.main.toolbar" positionInParent="last">
     <children xsi:type="menu:ToolControl" xmi:id="_76uUAF9tEeO-yojH_y4TJA" elementId="Spacer Glue" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.renderers.swt/org.eclipse.e4.ui.workbench.renderers.swt.LayoutModifierToolControl">
@@ -2389,6 +2461,106 @@
   <commands xmi:id="__NWfCqqWEfCgEcP3k9eTww" elementId="AUTOGEN:::org.eclipse.mylyn.tasks.ui.actions.view/org.eclipse.mylyn.tasks.ui.open.repositories.view" commandName="Show Task Repositories View" description="Show Task Repositories View" category="__EVF66qWEfCgEcP3k9eTww"/>
   <commands xmi:id="__NWfC6qWEfCgEcP3k9eTww" elementId="AUTOGEN:::org.eclipse.mylyn.tasks.ui.actions.view/org.eclipse.mylyn.doc.legend.show.action" commandName="Show UI Legend" description="Show Tasks UI Legend" category="__EVF66qWEfCgEcP3k9eTww"/>
   <commands xmi:id="__NWfDKqWEfCgEcP3k9eTww" elementId="AUTOGEN:::org.eclipse.mylyn.tasks.ui.actions.view/org.eclipse.mylyn.context.ui.actions.tasklist.focus" commandName="Focus on Workweek" description="Focus on Workweek" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugUNnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.startContainers" commandName="&amp;Start" description="Start the selected containers" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugUdnGEfCuAtC_ivVepA" elementId="org.springframework.tooling.boot.ls.ToggleComment" commandName="Toggle Comment" category="_4Et5Q9nGEfCuAtC_ivVepA"/>
+  <commands xmi:id="_4EugUtnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.editConnection" commandName="Edit..." category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugU9nGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.copytocontainer" commandName="Copy to Container" description="Copy local files to a running Container" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugVNnGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.ui.structure.select.previous" commandName="Select Previous Element" description="Expand selection to include previous sibling" category="__EUe06qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugVdnGEfCuAtC_ivVepA" elementId="org.springframework.ide.eclipse.boot.dash.ToggleLineNumbers" commandName="Toggle Line Numbers" description="Toggle Line Numbers" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugVtnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.pauseContainers" commandName="&amp;Pause" description="Pause the selected containers" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugV9nGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.pullImage" commandName="&amp;Pull..." description="Pull Image from registry" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugWNnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.configureLabels" commandName="&amp;Configure Labels Filter..." description="Configure container labels to match with for filter." category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugWdnGEfCuAtC_ivVepA" elementId="org.springframework.tooling.ls.eclipse.commons.commands.OpenResourceInEditor" commandName="Open File in Editor" category="__EVF66qWEfCgEcP3k9eTww">
+    <parameters xmi:id="_4EugWtnGEfCuAtC_ivVepA" elementId="path" name="path" optional="false"/>
+  </commands>
+  <commands xmi:id="_4EugW9nGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.buildImage" commandName="&amp;Build Image" description="Build Image from Dockerfile" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugXNnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.openInHierarchyView" commandName="Open Image Hierarchy" description="Open the Docker image Hierarchy view" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugXdnGEfCuAtC_ivVepA" elementId="org.springframework.ide.eclipse.boot.dash.boot.dash.OpenLaunchConfigAction" commandName="Open Config" description="Open Launch Configuration" category="__EUe5qqWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugXtnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.removeContainers" commandName="&amp;Remove" description="Remove the selected containers" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugX9nGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.refreshConnection" commandName="Refresh" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugYNnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.pushImage" commandName="P&amp;ush..." description="Push Image tag to registry" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugYdnGEfCuAtC_ivVepA" elementId="org.springframework.tooling.ls.eclipse.gotosymbol.command" commandName="Goto Symbol" category="_4Et5QdnGEfCuAtC_ivVepA"/>
+  <commands xmi:id="_4EugYtnGEfCuAtC_ivVepA" elementId="org.eclipse.ui.persistWorkbenchState" commandName="Persist workbench state" description="Forces persistence of the current workbench state for potential future recovery " category="__EUe5qqWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugY9nGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.runImage" commandName="Run" description="Run an Image" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugZNnGEfCuAtC_ivVepA" elementId="org.springframework.ide.eclipse.boot.properties.editor.convertPropertiesToYaml" commandName="Convert .properties to .yaml" category="_4Et5QtnGEfCuAtC_ivVepA"/>
+  <commands xmi:id="_4EugZdnGEfCuAtC_ivVepA" elementId="org.springframework.tooling.boot.ls.rewrite.refactor" commandName="Refactor Spring Boot Project..." description="Rewrite Refactorings for Spring Boot projects" category="_4Et5Q9nGEfCuAtC_ivVepA"/>
+  <commands xmi:id="_4EugZtnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.commitContainer" commandName="Commit" description="Commit the selected container into a new image" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugZ9nGEfCuAtC_ivVepA" elementId="org.springframework.tooling.boot.ls.properties.convert-yaml-to-props" commandName="Convert .yaml to .properties" description="Converts Spring Boot properties file from .properties format to .yaml format" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugaNnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.tagImage" commandName="Add &amp;Tag" description="Add a tag to an Image" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugadnGEfCuAtC_ivVepA" elementId="org.springframework.ide.eclipse.boot.dash.ShowBootDashboard" commandName="Boot Dashboard" description="Show Boot Dashboard view" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugatnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.execContainer" commandName="Execute Shell" description="Get an interactive shell into this container" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4Euga9nGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.addConnection" commandName="&amp;Add Connection" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugbNnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.displayContainerLog" commandName="Display Log" description="Display the log for the selected container in the Console" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugbdnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.showInWebBrowser" commandName="Web Browser" description="Show in Web Browser" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugbtnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.showAllContainers" commandName="&amp;Show all Containers" description="Show all Containers, including non-running ones." category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4Eugb9nGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.removeImages" commandName="Re&amp;move " description="Remove the selected images" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugcNnGEfCuAtC_ivVepA" elementId="org.springframework.tooling.boot.ls.rewrite.boot-upgrade" commandName="Upgrade Spring Boot Version..." description="Upgrade Spring Boot Version for a Spring Boot project" category="_4Et5Q9nGEfCuAtC_ivVepA"/>
+  <commands xmi:id="_4EugcdnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.removeTag" commandName="&amp;Remove Tag" description="Remove a tag from an Image with multiple tags" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugctnGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.ui.add.block.comment" commandName="Add Block Comment" description="Add Block Comment" category="__EUe06qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4Eugc9nGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.removeContainerLog" commandName="Remove Log" description="Remove the console log for the selected container" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugdNnGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.ui.open.file.from.source" commandName="Open Selection" description="Open an editor on the selected link" category="__EUe06qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugddnGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.ui.goto.matching.bracket" commandName="Matching Character" description="Go to Matching Character" category="__EUe3aqWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugdtnGEfCuAtC_ivVepA" elementId="org.springframework.ide.eclipse.boot.commands.editStartersCommand2" commandName="Edit Starters 2" category="_4Et5QtnGEfCuAtC_ivVepA"/>
+  <commands xmi:id="_4Eugd9nGEfCuAtC_ivVepA" elementId="org.springframework.ide.eclipse.boot.restart.commands.restart" commandName="Trigger Restart" description="Restart Spring Boot Application" category="__EVF4KqWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugeNnGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.ui.quick_outline" commandName="Quick Outline" description="Show the quick outline for the editor input" category="__EUe3aqWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugednGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.restartContainers" commandName="Res&amp;tart" description="Restart selected containers" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugetnGEfCuAtC_ivVepA" elementId="org.springframework.ide.eclipse.boot.dash.boot.dash.RestartAction" commandName="(Re)start" description="(Re)start Boot App" category="__EUe5qqWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4Euge9nGEfCuAtC_ivVepA" elementId="editor.action.triggerSuggest" commandName="Invoke Content Assist" category="__EVF66qWEfCgEcP3k9eTww">
+    <parameters xmi:id="_4EugfNnGEfCuAtC_ivVepA" elementId="org.eclipse.lsp4e.path.param" name="Resource Path (unnecessary, only to make lsp4e happy)" typeId="org.eclipse.lsp4e.pathParameterType"/>
+    <parameters xmi:id="_4EugfdnGEfCuAtC_ivVepA" elementId="org.eclipse.lsp4e.command.param" name="Command id (unnecessary, only to make lsp4e happy)" typeId="org.eclipse.lsp4e.commandParameterType"/>
+  </commands>
+  <commands xmi:id="_4EugftnGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.ui.structure.select.next" commandName="Select Next Element" description="Expand selection to include next sibling" category="__EUe06qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4Eugf9nGEfCuAtC_ivVepA" elementId="org.springframework.ide.eclipse.boot.properties.editor.convertYamlToProperties" commandName="Convert .yaml to .properties" category="_4Et5QtnGEfCuAtC_ivVepA"/>
+  <commands xmi:id="_4EuggNnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.copyfromcontainer" commandName="Copy from Container" description="Copy files from running Container to a local directory" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EuggdnGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.ui.remove.block.comment" commandName="Remove Block Comment" description="Remove Block Comment" category="__EUe06qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EuggtnGEfCuAtC_ivVepA" elementId="org.springframework.ide.eclipse.boot.ui.EnableDisableBootDevtools" commandName="Add/Remove Boot Devtools" category="_4Et5QtnGEfCuAtC_ivVepA"/>
+  <commands xmi:id="_4Eugg9nGEfCuAtC_ivVepA" elementId="org.springframework.ide.eclipse.boot.commands.editStartersCommand" commandName="Edit Starters" category="_4Et5QtnGEfCuAtC_ivVepA"/>
+  <commands xmi:id="_4EughNnGEfCuAtC_ivVepA" elementId="org.eclipse.lsp4e.folding.collapseAll" commandName="Fold All" category="__EUe4aqWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EughdnGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.ui.structure.select.enclosing" commandName="Select Enclosing Element" description="Expand selection to include enclosing element" category="__EUe06qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EughtnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.showInPropertiesView" commandName="Properties" description="Show in Properties View" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4Eugh9nGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.ui.structure.select.last" commandName="Restore Last Selection" description="Restore last selection" category="__EUe06qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugiNnGEfCuAtC_ivVepA" elementId="org.eclipse.lsp4e.folding.expandAll" commandName="Unfold All" category="__EUe4aqWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugidnGEfCuAtC_ivVepA" elementId="org.springsource.ide.eclipse.commons.ui.stop" commandName="Stop Application" description="Stop last launched application" category="_4Et5RNnGEfCuAtC_ivVepA"/>
+  <commands xmi:id="_4EugitnGEfCuAtC_ivVepA" elementId="java.execute.workspaceCommand" commandName="Execute Java Command in Workspace" category="__EVF66qWEfCgEcP3k9eTww">
+    <parameters xmi:id="_4Eugi9nGEfCuAtC_ivVepA" elementId="org.eclipse.lsp4e.path.param" name="Resource Path (unnecessary, only to make lsp4e happy)" typeId="org.eclipse.lsp4e.pathParameterType"/>
+    <parameters xmi:id="_4EugjNnGEfCuAtC_ivVepA" elementId="org.eclipse.lsp4e.command.param" name="Command id (unnecessary, only to make lsp4e happy)" typeId="org.eclipse.lsp4e.commandParameterType"/>
+  </commands>
+  <commands xmi:id="_4EugjdnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.removeConnection" commandName="&amp;Remove" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugjtnGEfCuAtC_ivVepA" elementId="org.springframework.ide.eclipse.boot.dash.boot.dash.StopAction" commandName="Stop" description="Stop Boot App" category="__EUe5qqWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4Eugj9nGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.ui.cleanup.document" commandName="Cleanup Document..." description="Cleanup document" category="__EUe06qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugkNnGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.ui.format" commandName="Format" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EugkdnGEfCuAtC_ivVepA" elementId="org.springsource.ide.eclipse.commons.ui.relaunch" commandName="Relaunch Application" description="Relaunch last launched application" category="_4Et5RNnGEfCuAtC_ivVepA"/>
+  <commands xmi:id="_4EugktnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.showAllImages" commandName="&amp;Show all Images" description="Show all Images, including intermediate images." category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4Eugk9nGEfCuAtC_ivVepA" elementId="org.springframework.tooling.boot.ls.modulith.metadata.refresh" commandName="Refresh Modulith Metadata" description="Refresh project's Modulith metadata and re-validate the project" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EvHYNnGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.ui.format.active.elements" commandName="Format Active Elements" description="Format active elements" category="__EUe06qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EvHYdnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.showInSystemExplorer" commandName="System Explorer" description="%command.showInSystemExplorer.menu.description" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EvHYtnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.stopContainers" commandName="&amp;Stop" description="Stop the selected containers" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EvHY9nGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.ui.toggle.comment" commandName="Toggle Comment" description="Toggle Comment" category="__EUe06qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EvHZNnGEfCuAtC_ivVepA" elementId="spring.initializr.addStarters" commandName="Add Spring Boot Starters" description="Adds Spring Boot Starters dependencies">
+    <parameters xmi:id="_4EvHZdnGEfCuAtC_ivVepA" elementId="org.eclipse.lsp4e.command.param" name="command" typeId="org.eclipse.lsp4e.commandParameterType"/>
+    <parameters xmi:id="_4EvHZtnGEfCuAtC_ivVepA" elementId="org.eclipse.lsp4e.path.param" name="path" typeId="org.eclipse.lsp4e.pathParameterType"/>
+  </commands>
+  <commands xmi:id="_4EvHZ9nGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.filterContainersWithLabels" commandName="Filter by &amp;Labels" description="Show containers that have specified labels." category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EvHaNnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.enableConnection" commandName="&amp;Enable Connection" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EvHadnGEfCuAtC_ivVepA" elementId="org.springsource.ide.eclipse.boot.BootLaunchShortcut.debug" commandName="Debug Spring Boot App" description="Debug Spring Boot App" category="__EVF4KqWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EvHatnGEfCuAtC_ivVepA" elementId="org.springframework.ide.eclipse.boot.dash.boot.dash.RedebugAction" commandName="(Re)debug" description="(Re)debug Boot App" category="__EUe5qqWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EvHa9nGEfCuAtC_ivVepA" elementId="org.springframework.tooling.boot.ls.properties.convert-props-to-yaml" commandName="Convert .properties to .yaml" description="Converts Spring Boot properties file from .yaml format to .properties format" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EvHbNnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.unpauseContainers" commandName="&amp;Unpause" description="Unpause the selected containers" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EvHbdnGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.ui.format.document" commandName="Format" description="Format selection" category="__EUe06qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EvHbtnGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.killContainers" commandName="&amp;Kill" description="Kill the selected containers" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EvHb9nGEfCuAtC_ivVepA" elementId="org.eclipse.linuxtools.docker.ui.commands.refreshExplorerView" commandName="&amp;Refresh" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EvHcNnGEfCuAtC_ivVepA" elementId="org.springsource.ide.eclipse.boot.BootLaunchShortcut.run" commandName="Run Spring Boot App" description="Run Spring Boot App" category="__EVF4KqWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EvHcdnGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.ui.search.find.occurrences" commandName="Occurrences in File" description="Find occurrences of the selection in the file" category="__EUe06qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EvHctnGEfCuAtC_ivVepA" elementId="org.eclipse.wst.sse.ui.outline.customFilter" commandName="&amp;Filters" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4EvHc9nGEfCuAtC_ivVepA" elementId="org.springframework.tooling.ls.eclipse.commons.commands.OpenJavaElementInEditor" commandName="Open Java Element in Editor" category="__EVF66qWEfCgEcP3k9eTww">
+    <parameters xmi:id="_4EvHdNnGEfCuAtC_ivVepA" elementId="bindingKey" name="bindingKey" optional="false"/>
+    <parameters xmi:id="_4EvHddnGEfCuAtC_ivVepA" elementId="projectName" name="projectName" optional="false"/>
+  </commands>
+  <commands xmi:id="_4LP_ENnGEfCuAtC_ivVepA" elementId="AUTOGEN:::org.eclipse.linuxtools.docker.launchActionSet/org.eclipse.debug.internal.ui.actions.RunWithConfigurationAction" commandName="Run As" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4LQmINnGEfCuAtC_ivVepA" elementId="AUTOGEN:::org.eclipse.linuxtools.docker.launchActionSet/org.eclipse.debug.internal.ui.actions.RunHistoryMenuAction" commandName="Run History" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4LQmIdnGEfCuAtC_ivVepA" elementId="AUTOGEN:::org.eclipse.linuxtools.docker.launchActionSet/org.eclipse.debug.internal.ui.actions.RunDropDownAction" commandName="Run" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4LQmItnGEfCuAtC_ivVepA" elementId="AUTOGEN:::org.springsource.ide.eclipse.commons.launch.actionSet/org.springsource.ide.eclipse.commons.launch.relaunch.action" commandName="Relaunch" category="__EVF66qWEfCgEcP3k9eTww"/>
+  <commands xmi:id="_4LRNMNnGEfCuAtC_ivVepA" elementId="AUTOGEN:::org.springsource.ide.eclipse.commons.launch.actionSet/org.springsource.ide.eclipse.commons.launch.stop.action" commandName="Terminate" category="__EVF66qWEfCgEcP3k9eTww"/>
   <addons xmi:id="__D19vqqWEfCgEcP3k9eTww" elementId="org.eclipse.e4.core.commands.service" contributorURI="platform:/plugin/org.eclipse.platform" contributionURI="bundleclass://org.eclipse.e4.core.commands/org.eclipse.e4.core.commands.CommandServiceAddon"/>
   <addons xmi:id="__D19v6qWEfCgEcP3k9eTww" elementId="org.eclipse.e4.ui.contexts.service" contributorURI="platform:/plugin/org.eclipse.platform" contributionURI="bundleclass://org.eclipse.e4.ui.services/org.eclipse.e4.ui.services.ContextServiceAddon"/>
   <addons xmi:id="__D19wKqWEfCgEcP3k9eTww" elementId="org.eclipse.e4.ui.bindings.service" contributorURI="platform:/plugin/org.eclipse.platform" contributionURI="bundleclass://org.eclipse.e4.ui.bindings/org.eclipse.e4.ui.bindings.BindingServiceAddon"/>
@@ -2400,7 +2572,7 @@
   <addons xmi:id="__D19xqqWEfCgEcP3k9eTww" elementId="MinMax Addon" contributorURI="platform:/plugin/org.eclipse.platform" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.addons.swt/org.eclipse.e4.ui.workbench.addons.minmax.MinMaxAddon"/>
   <addons xmi:id="__D19x6qWEfCgEcP3k9eTww" elementId="org.eclipse.ui.workbench.addon.0" contributorURI="platform:/plugin/org.eclipse.platform" contributionURI="bundleclass://org.eclipse.e4.ui.workbench/org.eclipse.e4.ui.internal.workbench.addons.HandlerProcessingAddon"/>
   <addons xmi:id="__D9ScKqWEfCgEcP3k9eTww" elementId="SplitterAddon" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.addons.swt/org.eclipse.e4.ui.workbench.addons.splitteraddon.SplitterAddon"/>
-  <addons xmi:id="_FKUI0ausEfClEt1U5-WeJw" elementId="org.eclipse.ui.ide.addon.0" contributionURI="bundleclass://org.eclipse.ui.ide/org.eclipse.ui.internal.ide.addons.SaveAllDirtyPartsAddon"/>
+  <addons xmi:id="_IYS0IKimEeS11vbz3f9ezw" elementId="org.eclipse.ui.ide.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.ide" contributionURI="bundleclass://org.eclipse.ui.ide/org.eclipse.ui.internal.ide.addons.SaveAllDirtyPartsAddon"/>
   <addons xmi:id="_dz0JgGOlEeSMMaPQU2nlzw" elementId="org.eclipse.ui.ide.application.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.ui.ide.application/org.eclipse.ui.internal.ide.application.addons.ModelCleanupAddon"/>
   <categories xmi:id="__EUe0KqWEfCgEcP3k9eTww" elementId="org.eclipse.team.ui.category.team" name="Version control (Team)" description="Actions that apply when working with a version control system"/>
   <categories xmi:id="__EUe0aqWEfCgEcP3k9eTww" elementId="org.eclipse.ui.category.views" name="Views" description="Commands for opening views"/>
@@ -2442,4 +2614,8 @@
   <categories xmi:id="__EVF6aqWEfCgEcP3k9eTww" elementId="org.eclipse.terminal.view.ui.commands.category" name="Terminal Commands"/>
   <categories xmi:id="__EVF6qqWEfCgEcP3k9eTww" elementId="org.eclipse.oomph.commands" name="Oomph"/>
   <categories xmi:id="__EVF66qWEfCgEcP3k9eTww" elementId="org.eclipse.core.commands.categories.autogenerated" name="Uncategorized" description="Commands that were either auto-generated or have no category"/>
+  <categories xmi:id="_4Et5QdnGEfCuAtC_ivVepA" elementId="org.springframework.tooling.ls.eclipse.gotosymbol.commands.category" name="STS4"/>
+  <categories xmi:id="_4Et5QtnGEfCuAtC_ivVepA" elementId="org.springframework.ide.eclipse.boot.commands.category" name="Spring Boot"/>
+  <categories xmi:id="_4Et5Q9nGEfCuAtC_ivVepA" elementId="org.springframework.ide.eclipse.commands" name="Spring Generic Text Editor" description="Spring Language Server Commands"/>
+  <categories xmi:id="_4Et5RNnGEfCuAtC_ivVepA" elementId="org.springsource.ide.eclipse.common.ui.commands" name="SpringSource Tools"/>
 </application:Application>

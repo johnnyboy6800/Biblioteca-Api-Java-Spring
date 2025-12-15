@@ -12,7 +12,7 @@ private LivroRepository livroRepo;
 		super();
 		this.livroRepo = livroRepo;
 	}
-	public List<Livro> listralivro(){
+	public List<Livro> listalivro(){
 		return livroRepo.findAll();	
 		}
 	public Livro listaLivroUnico(long id) {
